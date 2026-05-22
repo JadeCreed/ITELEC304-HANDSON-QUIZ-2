@@ -1,13 +1,13 @@
-# 🚗 Vehicle Management System (Django OOP Project)
+#  Vehicle Management System (Django OOP Project)
 
-## 📌 Description
+##  Description
 This project demonstrates Object-Oriented Programming (OOP) concepts in Django using **inheritance, method overriding, and polymorphism**.
 
 It models a simple vehicle system with a base `Vehicle` class and two child classes: `Car` and `Motorcycle`.
 
 ---
 
-## 🧠 OOP Concepts Used
+##  OOP Concepts Used
 
 ### ✔ Inheritance
 - `Car` and `Motorcycle` inherit from `Vehicle`
@@ -20,7 +20,7 @@ It models a simple vehicle system with a base `Vehicle` class and two child clas
 
 ---
 
-## 🏗️ Project Setup
+##  Project Setup
 
 ### 1. Create Project
 ```bash
